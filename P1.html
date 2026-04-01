@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Sum and Math Functions</title>
+</head>
+
+<body>
+
+    <h2>Sum of arguments and Math objects</h2>
+
+    <p id="demo"></p>
+    <p id="math"></p>
+
+    <script>
+        function sumAll() {
+            let sum = 0;
+            for (let i = 0; i < arguments.length; i++) {
+                sum += arguments[i];
+            }
+            return sum;
+        }
+
+        // Display sum
+        document.getElementById("demo").innerHTML =
+            "Sum: " + sumAll(1, 123, 500, 115, 44, 88);
+
+        // Math calculations
+        let sinValue = Math.sin(123);
+        let cosValue = Math.cos(123);
+        let tanValue = Math.tan(123);
+
+        // Display math results
+        document.getElementById("math").innerHTML =
+            "Sin 123: " + sinValue + "<br>" +
+            "Cos 123: " + cosValue + "<br>" +
+            "Tan 123: " + tanValue;
+    </script>
+
+</body>
+
+</html>
